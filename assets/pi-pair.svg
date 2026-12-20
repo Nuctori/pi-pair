@@ -82,5 +82,5 @@
 
   <!-- footer -->
   <text x="60" y="576" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#484f58">persistent auditor resumed across rounds · prompt-cache hits · cost controlled</text>
-  <text x="60" y="598" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#484f58">main agent unreliable → capture &amp; audit independent · MIT · Nuctori</text>
+  <text x="60" y="598" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#484f58">main agent unreliable → capture &amp; audit independent · MITNC-1.0 · Nuctori</text>
 </svg>

@@ -243,4 +243,4 @@ Agent 决策链（chain.md，append-only D-NNN：Context/Decision/Rationale/Alte
 
 ## License
 
-MIT © Nuctori
+MITNC-1.0 © Nuctori

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 // 决策链存储：.pi/decision-auditor/chain.md（PI_PAIR_CHAIN_PUBLIC=1 时在 docs/decisions/chain.md）
 // （append-only，自动编号，supersede 声明）
 // 纯 Node 实现，无第三方依赖。

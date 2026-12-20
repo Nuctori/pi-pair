@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 // chain-store 单元测试：解析、编号、append-only、supersede、审计状态、convlog。
 // 运行: node --import tsx --test test/chain-store.test.ts
 // 或: npx tsx --test test/chain-store.test.ts

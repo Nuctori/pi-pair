@@ -252,4 +252,4 @@ Proof gaps (mechanical reconciliation)          Generalization findings (diverge
 
 ## License
 
-MIT © Nuctori
+MITNC-1.0 © Nuctori
